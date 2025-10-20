@@ -59,4 +59,16 @@ fun main(){
     }else{
         println("$playerName получает $monstrAttack урон! \n Осталось $currentHealth здоровья")
     }
+
+
+    var healingpotion: Int = 1
+    var healing: Int = 10
+
+    if (healingpotion >= 1){
+        healingpotion -=1
+        currentHealth += healing
+        println("Игрок $playerName использовал зелье исциления востоновил $healing здаровья ")
+    }else{
+        println("Игрок $playerName попытался использовать зелье исцеления только у него их нет")
+    }
 }
