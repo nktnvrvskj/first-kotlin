@@ -81,7 +81,7 @@ class Item(val id: String, val name: String, val description: String, var cost: 
             player.shield = true
             println("${player.name} take up the shield.")
         }else{
-            println("уже есть шит")
+            println("уже есть щит")
         }
     }
 }
