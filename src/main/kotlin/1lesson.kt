@@ -30,8 +30,7 @@ fun main(){
     if(currentHealth <= 0){
         isAlive = false
         println("игрок $playerName погиб ")
-    }
-    else{
+    }else{
         println("$playerName Выжил! осталось здаровья: $currentHealth")
     }
 
