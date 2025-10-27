@@ -79,9 +79,9 @@ class  Inventory{
     fun useItem(index: Int, player: Player): Boolean{
         if (index in 0 until items.size){
             val item = items[index]
-
             item.use(player)
-            removeItem(index)
+            items.removeAt(index)
+
             return true
         }
         println("Item don't exists")
