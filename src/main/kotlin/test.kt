@@ -1,18 +1,15 @@
-open class Weapon(val name: String,val demage: Int){
+open class Weapon(val name: String,val damage: Int){
 
     open fun displayinfo(){
-        println("${name}(Урон: ${demage})")
+        println("${name}(Урон: ${damage})")
     }
 }
 
-class MagicWeapon(name: String,demage: Int,val manaCost: Int):Weapon(name,demage) {
+class MagicWeapon(name: String, damage: Int, val manaCost: Int):Weapon(name,damage) {
     override fun displayinfo(){
-        println("${name}(Урон: ${demage},МААААААНА КАСТ: ${manaCost})")
+        println("${name}(Урон: ${this@MagicWeapon.damage},МААААААНА КАСТ: ${manaCost})")
     }
 }
-
-
-
 fun main(){
     val characterLevel = 10
     val charactername = "oleg"
