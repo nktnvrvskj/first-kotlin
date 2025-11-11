@@ -1,14 +1,11 @@
-open class Weapon(cname: String,cdemage: Int){
-    val name = cname
-    val demage = cdemage
+open class Weapon(val name: String,val demage: Int){
 
     open fun displayinfo(){
         println("${name}(Урон: ${demage})")
     }
 }
 
-class MagicWeapon(cname: String,cdemage: Int,cmanaCost: Int):Weapon(cname,cdemage) {
-    val manaCost = cmanaCost
+class MagicWeapon(name: String,demage: Int,val manaCost: Int):Weapon(name,demage) {
     override fun displayinfo(){
         println("${name}(Урон: ${demage},МААААААНА КАСТ: ${manaCost})")
     }
